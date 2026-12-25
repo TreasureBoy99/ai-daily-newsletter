@@ -1,0 +1,746 @@
+[
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Hosting My Own Comments",
+    "url": "https://www.lesswrong.com/posts/MPvPeqWFAaet93Hmr/hosting-my-own-comments",
+    "time": "2026-12-25T03:40:52+00:00",
+    "summary": "\n\nOne of my minor regrets with this blog has been fully outsourcing my\ncomments.  I do like the way commenting on social media platforms\nlowers the friction for many commenters and draws people into the\ndiscussion, but it also means giving up a lot of control over the\ncommenting experience.  I asked AI to add a comment system, and after\nsome iteration it's a good match for what I was imagining!\n\n\n\n\nThis blog started with no comments: for my first six years (140 posts)\nit was just a single HTML f"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【51周】周五了来点轻松的，抽个 Premium 名额",
+    "url": "https://linux.do/t/topic/3426537",
+    "time": "2026-12-25T02:42:44+00:00",
+    "summary": "从揭秘一下 Premium 分组继续讨论：\n上次 Premium抽奖 又是上千回复，燃烧了不少社区积分，非常好，我们决定每周烧一下。\n刚在调试社区2026回顾功能，佬友提醒该抽奖了，一看又到了周五，那大家轻松点，抽个 Premium 名额。至于 Premium 是什么，看上面的前情帖子吧。\n奖品：Premium 名额 x 1\n截止：Mon, Dec 28, 2026 12:00 AM CST\n参与：回复即可，自动扣 24 社区点数\n\n2026年你的社区回顾已送达，速速前往查看吧：\nhttps://linux.do/my/activity/rewind\n532 个帖子 - 532 位参与者\n阅读"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "8 Ideas about Agent-Human Communication",
+    "url": "https://www.lesswrong.com/posts/ZGJLn6ZjsgvNmdxgb/8-ideas-about-agent-human-communication",
+    "time": "2026-12-25T01:36:04+00:00",
+    "summary": "Epistemic status: high conviction in importance of problem / point about fuzziness and relevance. Low conviction in particular solutions attempted / low context on space of other attempts. Looking to find others working on this!  Agent-human communication is looking increasingly important! And we don’t know how to measure it. Drake Thomas at Anthropic writes:I think a very high quality benchmark for \"skill at providing a human with good situational awareness of a giant messy situation\" would be "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Is chronological information responsible for Pangram’s low pre-2020 false positive rate?",
+    "url": "https://www.lesswrong.com/posts/gxb5Bg5Gyr4AFTnKp/is-chronological-information-responsible-for-pangram-s-low",
+    "time": "2026-12-25T00:43:39+00:00",
+    "summary": "As we‘re gravitating toward more reliance on Pangram, I think it’s worth taking seriously the possibility that its low false positive rate on pre-2020 text fails to generalize. This article proposes a common-sense mechanism: Pangram exploits chronological cues to distinguish pre-2020 text and call it as 100% human. Pangram can’t definitively verify that post-2020 text is human generated, so we don’t know it’s false positive rate on text that’s being written now.Discuss"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "What is going to happen by Christmas?",
+    "url": "https://www.lesswrong.com/posts/SxnudX4uMXgGF4G7t/what-is-going-to-happen-by-christmas",
+    "time": "2026-12-24T23:17:20+00:00",
+    "summary": "What is going to happen by Christmas?Yudkowsky periodically repeats that if you can predict in which direction you would change your mind at a later time, you should change it immediately. I thought I learned to do that decently, but man AI makes it hard.I have been improving my personal cybersec for about 2 years. On November 4, I considered whether I should switch my ssh keys away from elliptic curve cryptography, while also adding quantum resistance because why not. After gathering some infor"
+  },
+  {
+    "source": "Simon Willison",
+    "category": "tools",
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "time": "2026-12-24T22:58:15+00:00",
+    "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n\nTags: sqlite, youtube, datasette, datasette-lite, alex-garcia, blues"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "time": "2026-12-24T22:32:42+00:00",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Latent reasoning knows where it is, not how it got there: arithmetic on thought branches",
+    "url": "https://www.lesswrong.com/posts/eDQesHEZZaWts2Fe6/latent-reasoning-knows-where-it-is-not-how-it-got-there",
+    "time": "2026-12-24T21:33:24+00:00",
+    "summary": "TL;DR: Models can engage in latent reasoning: thinking without using the explicit chain of thought, by bypassing token generation and feeding the last-layer hidden states directly as the next input. This form of reasoning has its own properties: one is that it doesn't commit to a single token per pass and can keep multiple \"token candidates\" in mind and compute on them at once.This shapes up to have a BFS-like structure, which we could interpret as a weighted sum of search branches. So far, this"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Non-political AI safety donation recommendations",
+    "url": "https://www.lesswrong.com/posts/actouvW98B3heB3qv/non-political-ai-safety-donation-recommendations",
+    "time": "2026-12-24T21:26:44+00:00",
+    "summary": "Summary: In my earlier post, I recommended political donations to some (but not all) U.S. AI safety donors. This post is for anyone who don't want to make political donations, whether that's because you're not a U.S. citizens/permanent resident, have a sensitive job, or are concerned about privacy. The post details my non-political donation recommendations, with a focus on donors who don't work at frontier AI companies.Note: I advise donors on political and 501(c)(4) giving. I think this post mo"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "My OpenAI Preparedness Challenge Submission",
+    "url": "https://www.lesswrong.com/posts/9bHW64Xdmg8m3Musf/my-openai-preparedness-challenge-submission",
+    "time": "2026-12-24T21:23:25+00:00",
+    "summary": "I was surprised by the progress of AI when interacting with GPT-3.5. Like many, I did not expect that level of performance that soon.Then came GPT-4, released in March of 2023. Before long, it became clear to me that we were no longer on the flat potion of the exponential curve of of accelerating AI capability. We had begun climbing on the much steeper part of the slope. I was, like many, shocked. This was rather unexpected.In October of that year, OpenAI announced an AI safety competition, the "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "A garbled list of projects I would like to fund (2026-12)",
+    "url": "https://www.lesswrong.com/posts/tMWN4raFnfzLgYXiY/a-garbled-list-of-projects-i-would-like-to-fund-2026-12",
+    "time": "2026-12-24T21:21:03+00:00",
+    "summary": "Tl;dr: I’m an evaluator on charity platform Lightcone Commons. This is a list of kinds of things I would like to fund, mixed in with some of my past recommendation decisions. Me liking you is not a guarantee of funding, funders have to agree to fund my picks, but so far I’ve gotten pretty deep in my order.\nSuch dreams I had for this post. It was gonna be so good. I had 3 more specific posts elaborating on points in more detail I wanted to link to. I was gonna write out my thoughts so clearly. I "
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Please be careful with the band-aids",
+    "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids",
+    "time": "2026-12-24T21:10:55+00:00",
+    "summary": "This post was written in my personal capacity and does not reflect the opinions of anyone else. Some statistics in the post have high uncertainty.First, kudos to METR and Anthropic for the extremely informative embedded evaluation reports! In this post, I try to piece together and retell the story around Anthropic models' cover-ups of their own cheating, from METR's alignment report.My takeaway is generally in line with METR's assessment[1] (pages 20-21):Anthropic trained and iterated against mi"
+  },
+  {
+    "source": "LessWrong",
+    "category": "policy",
+    "title": "Are We Doing Anything About \"Danger-First\" Agent Swarms?",
+    "url": "https://www.lesswrong.com/posts/r62JsPuruK6nECmJB/are-we-doing-anything-about-danger-first-agent-swarms",
+    "time": "2026-12-24T21:08:13+00:00",
+    "summary": "Epistemic effort: Spent 6 months in 2023 working part-time on this, worked heads down since then, and rushed this article out in a day while trying to catch up with what's happening. Words 100% human authored, Claude for some research and feedback.SummaryWhen I advocated for what I will simply call safety-first agents back in 2023, the field was pre-paradigmatic and neglected. I got the impression the EA and AI safety communities wasn't very interested in this field, and opted to self-fund work "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "送自己的圣诞节礼物喵",
+    "url": "https://linux.do/t/topic/3425250",
+    "time": "2026-12-24T20:38:40+00:00",
+    "summary": "圣诞节到啦，佬友们圣诞快乐喵～\n家里没有零食了，半夜又刷到很多美食视频。干脆给自己买点零食当圣诞礼物好了喵 \n于是…\n\n（请忽略我乱糟糟的房间喵呜\n\n满满的5大袋喵 \n商家拿编织袋装的，一开门都没发现，还以为谁家垃圾丢门口了。拉开一看才发现是我的零食（诶嘿～\n\n吃美了，现在好幸福呀喵w\n\n\n点开看 （点击了解更多详细信息）\n18 个帖子 - 17 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "卧槽，我爱你们😍",
+    "url": "https://linux.do/t/topic/3425010",
+    "time": "2026-12-24T17:04:51+00:00",
+    "summary": "\n太给力了兄弟们，你们就是我的神，我还能吃上这个\n\n今晚候机的时候，看到这个页面，还在想怎么 5 个还缺一个，这个矩阵不满，有点难受，心想事成了属于是！哈哈\n33 个帖子 - 23 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "为了在许愿的时候生成好看的UI，让AI整理了一些前端模板",
+    "url": "https://linux.do/t/topic/3424964",
+    "time": "2026-12-24T16:47:04+00:00",
+    "summary": "目前整理收集的数量还不太多，佬友们有什么好看的模板吗？\n\n\n\nui.nite07.com\n\n\nUI 风格图鉴 · 38 种界面风格参考\n\n\n\n\n\n18 个帖子 - 17 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "time": "2026-12-24T16:01:28+00:00",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+  },
+  {
+    "source": "TechCrunch AI",
+    "category": "industry",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "time": "2026-12-24T15:00:00+00:00",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "平安夜快乐！看到的人明年一整年顺利～",
+    "url": "https://linux.do/t/topic/3424327",
+    "time": "2026-12-24T14:28:25+00:00",
+    "summary": "看到我的人A*！！\n祝各位平平安安，提前祝各位圣诞快乐！\n12 个帖子 - 12 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "OpenHands 申请领 $100 额度，实测能用 6.3a、opus5.6",
+    "url": "https://linux.do/t/topic/3424182",
+    "time": "2026-12-24T13:55:10+00:00",
+    "summary": "\n附带实测6.3a medium思考程度鹈鹕：\n\n34 个帖子 - 30 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "圣诞快乐 平安喜乐 兔女郎们来了",
+    "url": "https://linux.do/t/topic/3424166",
+    "time": "2026-12-24T13:52:37+00:00",
+    "summary": "\n\n\n\n\n\nPromot：\n60秒，竖屏9:16，24fps。实拍高定时装短片，采用先锋圣诞MV剪辑风格。无畏、挑衅、俏皮。\n色彩锁定：全场仅保留一种彩色——鲜艳绯红色（#D90429）。其余所有元素均为纯黑、利落纯白、中性灰与金属银。肤色保持自然无偏色。服装、置景、灯光及平面视觉特效中严禁出现绿色或其他多余色相。\n人物设定：一位成年女性。全程60秒保持面部特征、发型、眼神与身材比例完全一致。自然真实皮肤质感，保留细腻真实毛孔；自然五指手部结构；两套造型中露出的腰腹上均可见一枚小巧的金属银脐钉。\n服装造型——两阶段 + 拆礼盒细节：\n\n第一阶段（0.0-21.0秒）：绯红与黑色印花圣诞丁字比基"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "用 Rust 给 Windows 11 写了个桌面美化工具：Dock、顶栏、灵动岛、内置12 种布局",
+    "url": "https://linux.do/t/topic/3424093",
+    "time": "2026-12-24T13:36:36+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n一直很喜欢 macOS 的 Dock 和顶栏，但又离不开 Windows(切~就是买不起~)，于是自己动手写了一个：DeskGlaze 琉璃桌面。用 Dock 和顶栏代替系统任务栏，长什么样、放在哪、显示什么，都"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "抖音上发现有人发LD，这也能发？",
+    "url": "https://linux.do/t/topic/3424043",
+    "time": "2026-12-24T13:28:15+00:00",
+    "summary": "刷抖音突然出现熟悉的界面，仔细一看，这不是LD吗？\n\n46 个帖子 - 47 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "Hacker News",
+    "category": "tools",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "time": "2026-12-24T11:33:09+00:00",
+    "summary": "Comments"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "佬们，你们要的 Muse生成涩涩 图模破甲的skill整理出来了",
+    "url": "https://linux.do/t/topic/3423435",
+    "time": "2026-12-24T11:31:23+00:00",
+    "summary": "\n\nSKILL.md (14.2 KB)\n佬们，我的muse用同一个验收的提示词也做不到0拦截，大概5 6层的出图率，这个skill是长期调教下让muse总结出的，你们拿去试试，具体情况还是得看账号本身，调教得好的Muse要较为容易些。\n有问题的可以参考下在原帖的焚决，都很详细：\nhttps://linux.do/t/topic/3402786?u=fafo\n顺带附几张最新的提示词，佬们可以试试看能不能摇出来：\n\n提示词 （点击了解更多详细信息）\n\n\n\n\n\n\n佬们，上周期5亿额度和这周期刚开始5亿token跑满，全是花在研究图模破甲上的，大量的图片和提示词的调优，，很多坑都给你们踩了，稳当的打"
+  },
+  {
+    "source": "MIT Technology Review AI",
+    "category": "research",
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "time": "2026-12-24T10:00:00+00:00",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【开源】中兴路由开源开 SSH + 不刷机插件市场，内置 AI MCP",
+    "url": "https://linux.do/t/topic/3422823",
+    "time": "2026-12-24T09:34:07+00:00",
+    "summary": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容：\n\n我的帖子已经打上 开源推广 标签： 是\n我的开源项目完整开源，无未开源部分： 是\n我的开源项目已链接认可 LINUX DO 社区： 是\n我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是\n以上选择我承诺是永久有效的，接受社区和佬友监督： 是\n\n以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出\n\n\n在线体验：zteplus.org/demo\nGitHub 仓库：MiohalationM/zteplus\n官网与文档：zteplus.org\n\n家里用的中兴BE5100路由器，突然想折腾下，看了社区连开 SSH"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【续集-提示词分享】关于我完整逆向了 「Gemini guided learning 史上最强学习提示词」！",
+    "url": "https://linux.do/t/topic/3422467",
+    "time": "2026-12-24T09:02:55+00:00",
+    "summary": "\n\n\n\n\n关于我完整逆向了 Gemini guided learning 的系统提示词，现在该咋办？ \n\n\n开发调优\n\n\n\n    昨晚跟 Gemini 深入探讨了 Jepa 和世界模型，配合 Gemini guided learning 学习，一问一答数十轮之后，发现效果非常好。 \n今天早上花了3个多小时，完整逆向出来了 Gemini Guided Learning 的系统提示词，经过了数十轮新会话的交叉验证，现在还留着完整聊天记录和过程中的产物记录。 \n时间主要花在交叉验证上，提示词逆向本身还是不难的（有经验就还好，之前尝…\n  \n\n接上文，提示词逆向策略与方法分享，着急的可以直接跑到底部"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "【已结束】【鸟站】月末了，一堆羊毛没干干净，全站加10刀额度。| 狂干20亿token卧槽 先停车了",
+    "url": "https://linux.do/t/topic/3422315",
+    "time": "2026-12-24T08:49:34+00:00",
+    "summary": "@所有人 集中号令，开始蹬特价分组\n看了一下，之前一大坨一大坨羊毛，都没蹬干净，哎失算了。\n浪费了好多呀，不过我相信佬友的能力，现在全站一共大概1000欧元的DeepSeek要快过期了。还有几十个活动号，一堆乱七八糟的渠道，看看能不能给他蹬完，全站加了10刀额度。\nPS：所有活动渠道都塞到了Party分组，方便调用。\n然后购买链接里面自带10刀兑换码，注册送5刀。\n已有账户的已经提前搭进去了。来蹬！！！！！！\n\n\n\nbirdman.us.ci\n\n\nNew API\nUnified AI API gateway and admin dashboard.\n\n\n\n\n\n购买链接\n鸟人公益站注册码 - L"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "Gemini Neon 很聪明，但我越来越不敢信任它了",
+    "url": "https://linux.do/t/topic/3422133",
+    "time": "2026-12-24T08:19:52+00:00",
+    "summary": "大概这个月初的时候，我订了 Gemini Ultra 5x ，那个时候 Claude 账号刚好被封了（从 8 月活到现在），就想着体验一下 Gemini 到底怎么样，顺带把 GPT Pro 也退订了\n\n当时想用 Ultra 送的 1000 CU 微调一个小模型自己玩玩，但本人对机器学习这方面又不太懂，于是就把需求告诉了 Gemini Neon，让它制定方案、执行训练，以及跟踪训练效果\n一开始感觉还挺不错的，进行到一半的时候，Gemini 去网上查了一些相关资料，建议我补充一些优质训练数据，我想着那就补呗，索性让它自己去折腾\n正好那几天反重力上线了 Agent 集群模式，我就打开体验了一下。让 "
+  },
+  {
+    "source": "Latent Space AINews",
+    "category": "industry",
+    "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+    "url": "https://latent.space/p/ainews-agent-oversight/",
+    "time": "2026-12-24T08:09:05+00:00",
+    "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "撸管与A股，个人反思总结",
+    "url": "https://linux.do/t/topic/3421960",
+    "time": "2026-12-24T07:53:33+00:00",
+    "summary": "为什么我最近在大A的操作一直在错？为什么我最近的起飞次数越来越多？\n我从来没有想到，撸管与交易，会在此刻带给我如此强烈的相似感。\n前天过了十二点，第二天还要上班，我躺被窝里刷推特。看到有人甩了个链接，我顺手就点开了。不出所料，就是那种网站。身体一有反应，手就开始往裤子里面摸。\n等事情结束，人彻底安静了下来，意识到发生了什么，和晚上回来对交易的复盘产生了共振。从点开链接到手伸进去，全程不超过两分钟。这中间没有思考，没有策略，没有风控，只有最原始的冲动在接管我的大脑。\n这跟我白天的交易操作的错误，是同样的原理。\n22是大A这两周最惨烈的一天。21号缩量暴涨之后，我早上盘前其实想得明明白白：今天毫无"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "白嫖seedance 30000 积分（价值官方价1000元），直接复制丢给muse",
+    "url": "https://linux.do/t/topic/3421015",
+    "time": "2026-12-24T05:26:57+00:00",
+    "summary": "刚走完一遍，分享给佬友。ADC 106th Annual Awards 新增了「AI Filmmaking - CapCut AI」类别，主题 The Solo Agency，报名免费，还能申请 30000 CapCut 免费积分做片子。\n比赛要点\n\n资格：18+ 创作者/专业人士，学生不能参加这个类别（学生走 Young Ones - CapCut）\n作品：至少 1 分钟原创短片，至少 60% 在 CapCut Video Studio（网页/桌面）里完成，要实质使用它的 AI 生成/剪辑功能\n每人最多投 3 部\n提交：公开的 Instagram/YouTube/X/TikTok 链接，带 "
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "分享几个让 AI 编程少走弯路的提示词，顺便抄抄佬友们的作业",
+    "url": "https://linux.do/t/topic/3420988",
+    "time": "2026-12-24T05:19:12+00:00",
+    "summary": "最近一直在折腾各种 AI 编程工具，突然发现一个问题：\n同样的模型，不同的使用方式，出来的效果差距是真的大。​\n尤其是维护老项目的时候，AI 写代码可能只需要两分钟，自己排查它引入的问题却要半小时。\n分享几个个人觉得比较实用的思路。\n\n1. 先让 AI 看代码，别急着让它改\n遇到需求或者 Bug，不要上来就让 AI 直接修改代码，可以先给它这样一段提示词：\n先不要修改任何代码。\n\n1. 梳理当前功能的完整调用链。\n2. 分析现有业务逻辑和数据流转。\n3. 找出问题可能出现的位置，并给出代码依据。\n4. 提供修改方案及可能影响的范围。\n5. 等我确认方案后再执行修改。\n\n特别是业务复杂的老项目，"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand Brains Theory for Neuromorphic Systems",
+    "url": "https://arxiv.org/abs/2612.37822",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37822v1 Announce Type: new \nAbstract: Neuromorphic computing seeks to reduce the costs of computation and data transfer in artificial intelligence by leveraging biological principles such as neuronal dynamics, local learning mechanisms, and parallel network architectures. However, many existing learning approaches for neuromorphic neural networks rely on simplified neuronal models, surrogate gradient approximations, or non-local error propagation mechanisms. The study introduces an ex"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision",
+    "url": "https://arxiv.org/abs/2612.37888",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37888v1 Announce Type: new \nAbstract: Hybrid spiking-analog (SNN-ANN) event-camera pipelines run a spiking front-end in continuous time and invoke an analog head once per window on accumulated spikes. We formalise this handoff as a finite-dimensional linear sketch of a point process and show that the conventional choice can discard, in the worst case, exactly what event cameras exist to deliver. A leak-free integrate-and-fire front-end is count-determined, so rate readout can be blind"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "How Reliable is Validation Accuracy for Estimating Surrogate Model Generalization in Surrogate-Assisted Evolutionary Algorithms?",
+    "url": "https://arxiv.org/abs/2612.38132",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38132v1 Announce Type: new \nAbstract: Surrogate-assisted evolutionary algorithms (SAEAs) address expensive optimization problems using surrogate models to approximate computationally expensive evaluation functions. To develop effective SAEAs, evaluating the generalization performance of surrogate models during the search process is crucial. In practice, surrogate accuracy is typically estimated using validation accuracy computed from a holdout subset of the limited training data. This"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "IFICON: Spike-driven in-context operator learning with graded spike-count neurons",
+    "url": "https://arxiv.org/abs/2612.39403",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39403v1 Announce Type: new \nAbstract: In-context operator networks (ICON) learn a family of differential-equation solution operators with one transformer that infers each operator from a few input-output examples, without weight updates. This suits spiking hardware, where on-chip training is hard, but existing spiking operator learners learn one operator at a time. We present IFICON, a spike-driven in-context operator network: every backbone synapse receives only integer spike counts "
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
+    "url": "https://arxiv.org/abs/2612.39417",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39417v1 Announce Type: new \nAbstract: Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants. Hybrid Genetic Search (HGS) has emerged as a state"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+    "url": "https://arxiv.org/abs/2612.38323",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38323v1 Announce Type: cross \nAbstract: As edge-computing demands increasingly dense on-chip digital signal processing (DSP) acceleration, navigating the trade-offs among precision, power dissipation, silicon area, and latency presents a massive design space intractable for manual optimization. This paper presents EvoFFT, an automated system-level design space exploration (DSE) framework for mixed-precision Fast Fourier Transform (FFT) processors using the NSGA-II algorithm. We have d"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks",
+    "url": "https://arxiv.org/abs/2612.38473",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38473v1 Announce Type: cross \nAbstract: At finite network size, physics-informed neural networks must represent distinct spatial structures that coexist and evolve. We introduce Cauchy-Adaptive Physics-Informed Neural Networks (CAPINN), which use PDE residuals to jointly select feature families, locations, and scales from a supplied Cauchy, tanh-derived, and Gaussian dictionary. Selected geometry is frozen, coefficients are jointly refitted, and bases are reconstructed across time int"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
+    "url": "https://arxiv.org/abs/2612.39043",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.39043v1 Announce Type: cross \nAbstract: Mamba-2's State Space Duality (SSD) enables hardware-efficient chunk-wise recurrence, yet its computational efficiency does not translate proportionally into prefill latency. Despite accounting for less than 5% of FLOPs, SSD consumes nearly 20% of prefill latency, motivating us to examine temporal dependencies across SSD heads. While SSD applies full recurrence uniformly, recurrent contributions to the SSD output vary substantially in temporal r"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "What a recurrent neural population must preserve to remember",
+    "url": "https://arxiv.org/abs/2612.10343",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.10343v3 Announce Type: replace \nAbstract: Understanding how biological and artificial networks use information requires knowing which changes in neural activity affect behaviour. During working memory, activity can change while the remembered item remains the same. What must that activity preserve for recall? We combined observations of recurrent neural networks with targeted perturbations. Before training, networks reported the cue at chance. Yet decoders identified the cue, and tria"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "Large Language Models for Tuning Evolution Strategies",
+    "url": "https://arxiv.org/abs/2405.10999",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2405.10999v2 Announce Type: replace-cross \nAbstract: Large Language Models (LLMs) exhibit broad coding and reasoning capabilities that can be harnessed for automated algorithm configuration. This paper presents an offline closed-loop feedback mechanism in which a local open-weight LLM iteratively inspects execution logs, proposes refinements to the step-size adaptation code of a (1+1)-Evolution Strategy (ES), and evaluates the resulting rule on continuous minimization benchmarks. The winni"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design",
+    "url": "https://arxiv.org/abs/2605.08756",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2605.08756v3 Announce Type: replace-cross \nAbstract: Automatic heuristic design (AHD) has emerged as a promising paradigm for solving NP-hard combinatorial optimization problems (COPs). Recent works show that large language models (LLMs), when integrated into well-designed frameworks (i.e., LLM-AHD), can autonomously discover high-performing heuristics. However, existing LLM-AHD frameworks typically treat LLMs as passive generators within fixed workflows, where the model generates heuristi"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "Uncertainty propagation in auto-regressive random neural network models",
+    "url": "https://arxiv.org/abs/2608.20483",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2608.20483v2 Announce Type: replace-cross \nAbstract: We develop analytical and particle-based methods for uncertainty propagation in random neural network models, where both the inputs and network parameters are allowed to be random. Building on the piecewise-linear structure of the Leaky ReLU activation function, we derive a local approximation of the neural network output with respect to perturbations in both its inputs and parameters. This approximation allows us to compute analytical e"
+  },
+  {
+    "source": "Arxiv cs.NE",
+    "category": "research",
+    "title": "Online Task Adaptation through Learned Local Plasticity",
+    "url": "https://arxiv.org/abs/2609.29281",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2609.29281v4 Announce Type: replace-cross \nAbstract: We investigate whether neural networks can learn to adapt to new tasks through local plasticity. We propose a Neural Cellular Automaton in which locally interacting cells maintain fast associative memories alongside their recurrent states. Each cell reads from its memory using keys derived from input features. Cells then update their recurrent states using input features, information from neighbouring cells, and memory readouts, eventual"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+    "url": "https://arxiv.org/abs/2612.37772",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37772v1 Announce Type: new \nAbstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. Th"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "When Decodable Grid States Fail to Compose",
+    "url": "https://arxiv.org/abs/2612.37803",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37803v1 Announce Type: new \nAbstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually. We investigate where these failures arise in Transformers that execute sequences of operations on synthetic grids. On previously unseen pairs of familiar operations, the model's own output head recovers the correct intermediate grid in 98.2% of trials, yet final accuracy is only 43.5%. We freeze th"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+    "url": "https://arxiv.org/abs/2612.37828",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37828v1 Announce Type: new \nAbstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled. We test this account with deep reinforcement learners in a continuous-time logit duopoly. We first prove that competitive prices pass through at most one fifth of a demand shi"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+    "url": "https://arxiv.org/abs/2612.37870",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37870v1 Announce Type: new \nAbstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These problems combine continuous geometry with ordered catalog levels or unordered material and component choices, but the benefit of pretrained tabular surrogates in these mixed spaces remains unclear. We compare frozen TabPFN and Gaussian process (GP) surrogates across 13 configurations on 33 analytical benchmarks: 8 ordinal eng"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Neural Cellular Automata for Combinatorial Optimization",
+    "url": "https://arxiv.org/abs/2612.37874",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37874v1 Announce Type: new \nAbstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+    "url": "https://arxiv.org/abs/2612.37880",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test F1@5 in both full-sequence and final-stage continual evaluation. Neither the learned halt-continue head nor a confidence rule showed a clear F1 gain over one cycle in paired test-sequence resampling."
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+    "url": "https://arxiv.org/abs/2612.37893",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37893v1 Announce Type: new \nAbstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in the HMLN parameterization. Further, we perform inference in our model that is robust to covariate shifts that may occur in the DNN embeddings by reparameterizing the HMLN. We evaluate our approach on Gr"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+    "url": "https://arxiv.org/abs/2612.37926",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to kee"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+    "url": "https://arxiv.org/abs/2612.37934",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37934v1 Announce Type: new \nAbstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+    "url": "https://arxiv.org/abs/2612.37948",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37948v1 Announce Type: new \nAbstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermittent frameworks often couple persistence with computation, increasing NVM traffic, energy overhead, and memory wear while limiting hardware portability. We observe that stop and recovery points need not "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Higher-order Lie group solvers for protein backbone generative models",
+    "url": "https://arxiv.org/abs/2612.37989",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37989v1 Announce Type: new \nAbstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are widely used to reduce the number of network evaluations. Motivated by this, we study higher-order Lie group solvers for pretrained backbone models, namely Runge-Kutta-Munthe-Kaas methods, two new exponential versions of the"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+    "url": "https://arxiv.org/abs/2612.37991",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37991v1 Announce Type: new \nAbstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model converged. The deployed rule, a windowed entropy-stability rule, cannot fire until several labeling iterations have elapsed, so every session pays a fixed labeling cost even when the model is stable from the outset. We replace this rule with a learned per-iteration convergence predictor,"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+    "url": "https://arxiv.org/abs/2612.37997",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.37997v1 Announce Type: new \nAbstract: How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own. Consider two lists of $d$ independent standard normal variables. One task asks for the table of all products between the lists and the other for its transpose. Either task alone needs one factor per row and one per column. Together they must agree on how to arrange the c"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+    "url": "https://arxiv.org/abs/2612.38014",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38014v1 Announce Type: new \nAbstract: In safety-critical tasks, reinforcement learning (RL) agents must achieve a trade-off between reward maximisation and safety at test time. Lagrangian and constrained policy optimisation approaches are aimed at solving this problem but do not provide a formal guarantee of safe deployment. Shielding methods override the policy's unsafe action proposals at exploration and deployment and provide a provable safety guarantee. The learned policy itself m"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+    "url": "https://arxiv.org/abs/2612.38049",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38049v1 Announce Type: new \nAbstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-spec"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+    "url": "https://arxiv.org/abs/2612.38050",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38050v1 Announce Type: new \nAbstract: A shallow Kolmogorov-Arnold network (KAN) with $m$ hidden nodes computes $F(x)=\\sum_{q=1}^m \\Phi_q(\\sum_{p=1}^n \\phi_{q,p}(x_p))$. Its functions can be read as a law only if $F$ fixes them up to the natural gauge. For $n\\ge 2m$ this holds under two non-degeneracy conditions, and $2m$ is sharp (earlier work, revised; proved here). New results: (1) Under non-degeneracy conditions, uniqueness for sparse nodes (few inputs each) from one pair of input "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+    "url": "https://arxiv.org/abs/2612.38057",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38057v1 Announce Type: new \nAbstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with the random seed. For a two-stream ICU model (LSTM over hourly physiology, MLP over treatment context) updated over three eras of an audited MIMIC-IV cohort, with its physiological encoder frozen (a declared update boundary) or fine-tuned, we measure agreement of Integrated-Gradients attri"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Understanding Transformer Training Dynamics via Decompilation",
+    "url": "https://arxiv.org/abs/2612.38070",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38070v1 Announce Type: new \nAbstract: Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model. Comparing circuits across training runs, architectures, and model sizes is difficult because different parts of the models can perform the same computation. In this work, we decompile transformers into executable programs to track and compare learned "
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "Characterizing task-dependent reservoir performance with Koopman-based descriptors",
+    "url": "https://arxiv.org/abs/2612.38073",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38073v1 Announce Type: new \nAbstract: Reservoir computing requires sufficiently rich dynamics, but increasing dynamical complexity does not necessarily improve performance. Quantifying task-relevant complexity is therefore important for understanding and comparing different reservoirs. We propose two complementary descriptors derived using kernel extended dynamic mode decomposition with a Nystr\\\"om approximation: angular-frequency entropy $H_{\\omega}$, measuring frequency diversity in"
+  },
+  {
+    "source": "Arxiv cs.LG",
+    "category": "research",
+    "title": "RF-SENSE: Passive RF Sensing for Dismount Localization in Occluded Environments",
+    "url": "https://arxiv.org/abs/2612.38082",
+    "time": "2026-12-24T05:00:00+00:00",
+    "summary": "arXiv:2612.38082v1 Announce Type: new \nAbstract: Sensing supports situational awareness by revealing the location and movement of personnel in mission-critical defense and security operations. Electro-optical and infrared sensors provide detailed observations, but vegetation, structures, and canopies can interrupt visual tracking. Transmissions carried by dismounts offer a complementary radio-frequency (RF) sensing opportunity. Conventional time-difference-of-arrival (TDoA) localization uses del"
+  },
+  {
+    "source": "LinuxDo",
+    "category": "community",
+    "title": "一个有意思的提示词，能让你学到奇奇怪怪的知识",
+    "url": "https://linux.do/t/topic/3420028",
+    "time": "2026-12-24T03:55:55+00:00",
+    "summary": "\n给我写一篇文章, 题材不限, 写那些你想让我看, 而我不知道的事, 或者你猜我可能不知道的.\n\n看到一个有意思的提示词，可以发给常用的对你有记忆的ai比如chatgpt或者gemini，感觉结果挺有意思的 \n111 个帖子 - 84 位参与者\n阅读完整话题"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "MoRA-World: A World Robots Can Practice In",
+    "url": "https://huggingface.co/papers/2612.40964",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the sc",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.40964"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "time": "2026-12-24T00:00:00.000Z",
+    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2612.31967"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "url": "https://huggingface.co/papers/2612.38977",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, ",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.38977"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "url": "https://huggingface.co/papers/2612.39846",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models ",
+    "heat": "3",
+    "github_url": "https://arxiv.org/abs/2612.39846"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "url": "https://huggingface.co/papers/2612.39800",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinemati",
+    "heat": "7",
+    "github_url": "https://arxiv.org/abs/2612.39800"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "url": "https://huggingface.co/papers/2612.38897",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-fram",
+    "heat": "6",
+    "github_url": "https://arxiv.org/abs/2612.38897"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "url": "https://huggingface.co/papers/2612.39578",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organiz",
+    "heat": "20",
+    "github_url": "https://arxiv.org/abs/2612.39578"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "url": "https://huggingface.co/papers/2612.39741",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) su",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.39741"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "url": "https://huggingface.co/papers/2612.39594",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time a",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.39594"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Polyphase Looped Language Models",
+    "url": "https://huggingface.co/papers/2612.39608",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast,",
+    "heat": "12",
+    "github_url": "https://arxiv.org/abs/2612.39608"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+    "url": "https://huggingface.co/papers/2612.38888",
+    "time": "2026-12-23T00:00:00.000Z",
+    "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the ",
+    "heat": "20",
+    "github_url": "https://arxiv.org/abs/2612.38888"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Neural Cellular Automata for Combinatorial Optimization",
+    "url": "https://huggingface.co/papers/2612.37874",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods a",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.37874"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "url": "https://huggingface.co/papers/2612.36801",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Part",
+    "heat": "0",
+    "github_url": "https://arxiv.org/abs/2612.36801"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+    "url": "https://huggingface.co/papers/2612.37769",
+    "time": "2026-12-22T00:00:00.000Z",
+    "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, e",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.37769"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "url": "https://huggingface.co/papers/2612.35524",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds ",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.35524"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+    "url": "https://huggingface.co/papers/2612.35372",
+    "time": "2026-12-21T00:00:00.000Z",
+    "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretr",
+    "heat": "1",
+    "github_url": "https://arxiv.org/abs/2612.35372"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "url": "https://huggingface.co/papers/2612.32047",
+    "time": "2026-12-19T00:00:00.000Z",
+    "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five i",
+    "heat": "4",
+    "github_url": "https://arxiv.org/abs/2612.32047"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://huggingface.co/papers/2612.32186",
+    "time": "2026-12-19T00:00:00.000Z",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent ",
+    "heat": "28",
+    "github_url": "https://arxiv.org/abs/2612.32186"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+    "url": "https://huggingface.co/papers/2612.28568",
+    "time": "2026-12-17T00:00:00.000Z",
+    "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answe",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.28568"
+  },
+  {
+    "source": "HuggingFace Papers",
+    "category": "research",
+    "title": "Meta-Learning Adaptations for Pretrained Language Models",
+    "url": "https://huggingface.co/papers/2612.23287",
+    "time": "2026-12-14T00:00:00.000Z",
+    "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval",
+    "heat": "2",
+    "github_url": "https://arxiv.org/abs/2612.23287"
+  }
+]
